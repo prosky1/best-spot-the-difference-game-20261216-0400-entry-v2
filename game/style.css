@@ -1,0 +1,39 @@
+/* The Tide Ledger page shell: one centred chart table, no network, no webfonts. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #071018; min-height: 100%; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #17384a 0%, #071018 60%),
+    #071018;
+  color: #e8dcc0;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  gap: 6px;
+}
+#ledger-canvas {
+  width: min(1280px, 98vw);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(216, 178, 90, 0.35);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  max-width: 1280px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #9db4b8;
+  text-align: center;
+}
+</style>
